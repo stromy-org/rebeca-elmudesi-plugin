@@ -24,6 +24,6 @@ mcp_servers:
     url: https://toolkit-mcp.agreeablesand-310c38a5.swedencentral.azurecontainerapps.io/mcp
 plugin_name: Rebeca Elmudesi Asset Editor
 plugin_slug: rebeca-elmudesi
-provider_targets: openai,codex,claude,cursor,copilot,vscode,kiro
+provider_targets: openai,codex,claude,cursor,copilot,vscode,kiro,antigravity
 repo_slug: rebeca-elmudesi-plugin
 version: 0.1.0
