@@ -730,7 +730,7 @@
   "spreadsheet": {
     "headerFill": "#000000",
     "headerFont": "#FFFFFF",
-    "zebra": "#ffffff",
+    "zebra": "#E6E6E6",
     "numberFormats": {
       "currency": "#,##0.00",
       "percent": "0.0%",
@@ -740,7 +740,7 @@
     },
     "inputStyle": {
       "fontColor": "#1F3FBF",
-      "fill": "#ffffff"
+      "fill": "#E6E6E6"
     },
     "calcStyle": {
       "fontColor": "#000000"
@@ -931,6 +931,6 @@
       "photo"
     ],
     "images_count": 10,
-    "sha256": "155eaf460e715da266a88b8b0a50edfc81c68064fc901e3339deb1c45c00e1a9"
+    "sha256": "b8756abe2cf10014619769248b83aee172db94d91dd19c6c29c3f0eba4440ac0"
   }
 }
