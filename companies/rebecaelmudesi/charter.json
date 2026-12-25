@@ -454,5 +454,10 @@
         ]
       }
     }
-  }
+  },
+  "decidedDefault": [
+    {"token": "--text-display-xl", "reason": "guidelines.md runs the type scale up to a 48px display."},
+    {"token": "--text-caption", "reason": "guidelines.md sets captions and measurements at 12px."},
+    {"token": "--text-overline", "reason": "guidelines.md starts the type scale at an 11px overline."}
+  ]
 }
