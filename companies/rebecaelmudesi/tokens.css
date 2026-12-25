@@ -162,6 +162,9 @@
   --style-rule-weight: 1px;
   --style-rule-style: solid;
   --style-space-step: 12px;
+  --style-type-scale: 1.333;
   --style-heading-weight: 700;
+  --style-heading-case: none;
+  --style-heading-tracking: -0.01em;
   --style-shadow: none;
 }
